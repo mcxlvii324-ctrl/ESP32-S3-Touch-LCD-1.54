@@ -115,7 +115,7 @@ SD Card (SD_MMC)
 Power & Battery
 	Battery Latch (Q2 MOSFET): 2, Battery ADC: 1
 
-Hardware Pinout Reference (ESP32-S3-Touch-LCD-1.54)Εξαγωγή στα Υπολογιστικά φύλλα
+Hardware Pinout Reference (ESP32-S3-Touch-LCD-1.54)
 
 Credits
 
