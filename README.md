@@ -6,6 +6,7 @@ An all-in-one smart desk companion firmware built with LVGL for the Waveshare ES
 Demo Video
 
 Check out the firmware in action on YouTube Shorts:
+https://youtube.com/shorts/gM4ydcWSUa8?si=oeg3KLRYTkQdEvfH
 Watch the demo by searching for ESP32 S3 Touch LCD 1 54 EN (gM4ydcWSUa8) or visiting lcdwizzard.com.
 
 Features & Tabs Overview
